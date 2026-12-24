@@ -22,7 +22,9 @@ Ssd_Final/
 ├── app.py             # Application code (add function)
 ├── test_app.py        # Unit tests
 ├── requirements.txt   # Python dependencies (pytest)
-└── Jenkinsfile        # Jenkins CI/CD pipeline definition
+├── Jenkinsfile        # Jenkins CI/CD pipeline definition
+├── .gitignore         # Excludes caches, venvs, .env and key files
+└── SECURITY.md        # Security policy & vulnerability reporting
 ```
 
 ## ▶️ Run locally
@@ -61,7 +63,6 @@ The pipeline reports success or failure at the end of each run.
 - Add static analysis / SAST (e.g. Bandit) as a pipeline stage
 - Add dependency vulnerability scanning
 - Enable branch protection and required status checks on `main`
-- Add a `.gitignore` and `SECURITY.md`
 
 ---
 
